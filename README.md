@@ -7,38 +7,48 @@ The system provides customers with an easy shopping experience and administrator
 ## 🚀 Technologies Used
 
 **Frontend**
+
 - Angular
 - TypeScript
 - HTML5 & CSS3
 
 **Backend**
+
 - C#
 - ASP.NET Core 9 Web API
 - Dapper
 - JWT Authentication
 
 **Database**
-- Oracle Database
-- SQL & PL/SQL
+
+- Oracle Database (Oracle XE)
+- PL/SQL
 
 **Other Tools**
+
 - Chart.js
 - Git & GitHub
 
 ## ✨ Main Features
 
 ### Customer
-- User Registration and Login.
+
+- Customer Login.
 - Browse plants and products.
 - View plant details and care information.
 - Shopping Cart.
 - Checkout and Place Orders.
 - Track Order Status.
+- Cancel Orders.
+
+**Note:** Customer registration is not currently available.
 
 ### Admin
+
+- Admin Login.
 - Admin Dashboard.
 - View Sales and Order Statistics.
-- Manage Products.
+- Manage Products (Add, Edit, and Delete).
 - Manage Orders.
 - Update Order Status.
 
@@ -75,13 +85,26 @@ Plants-Store/
 ## ⚙️ Installation and Setup
 
 1. Clone the repository.
+
 2. Set up Oracle Database using the provided SQL scripts.
-3. Configure the database connection.
+
+3. Configure the database connection string.
+
 4. Configure JWT settings.
+
 5. Run the ASP.NET Core Web API.
+
 6. Navigate to the Angular project directory.
-7. Run `npm install`.
-8. Run `ng serve`.
+
+7. Install dependencies:
+
+   `npm install`
+
+8. Run the Angular application:
+
+   `ng serve`
+
+9. Open the application at `http://localhost:4200`.
 
 ## 👨‍💻 Project Information
 
