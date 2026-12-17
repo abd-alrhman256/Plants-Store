@@ -1,0 +1,103 @@
+
+    
+
+
+<div class="profile-page">
+
+  <h1>My profile</h1>
+
+  <p class="state" *ngIf="isLoading">Loading...</p>
+
+  
+  <section class="panel" *ngIf="!isLoading">
+
+    <div class="panel-header">
+      <h2>Information</h2>
+      <button class="btn small" *ngIf="admin && !isEditing" (click)="startEdit()">
+        Edit
+      </button>
+    </div>
+
+    <div class="alert success" *ngIf="profileSuccess">{{ profileSuccess }}</div>
+    <div class="alert error" *ngIf="profileError">{{ profileError }}</div>
+
+ 
+    <dl class="info" *ngIf="admin && !isEditing">
+      <dt>Username</dt>
+      <dd>{{ username }}</dd>
+
+      <dt>Name</dt>
+      <dd>{{ admin.name || '-' }}</dd>
+
+      <dt>Email</dt>
+      <dd>{{ admin.email || '-' }}</dd>
+
+      <dt>Phone</dt>
+      <dd>{{ admin.phone || '-' }}</dd>
+    </dl>
+
+    <!-- Edit mode -->
+    <div *ngIf="admin && isEditing">
+
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" type="text" [(ngModel)]="editAdmin.name" />
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="email" [(ngModel)]="editAdmin.email" />
+      </div>
+
+      <div class="field">
+        <label for="phone">Phone</label>
+        <input id="phone" type="text" [(ngModel)]="editAdmin.phone" />
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" (click)="saveProfile()" [disabled]="isSavingProfile">
+          {{ isSavingProfile ? 'Saving...' : 'Save changes' }}
+        </button>
+        <button class="btn" (click)="cancelEdit()" [disabled]="isSavingProfile">
+          Cancel
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  
+  <section class="panel" *ngIf="!isLoading">
+
+    <div class="panel-header">
+      <h2>Change password</h2>
+    </div>
+
+    <div class="alert success" *ngIf="passwordSuccess">{{ passwordSuccess }}</div>
+    <div class="alert error" *ngIf="passwordError">{{ passwordError }}</div>
+
+    <div class="field">
+      <label for="oldPassword">Current password</label>
+      <input id="oldPassword" type="password" [(ngModel)]="oldPassword"
+             autocomplete="current-password" />
+    </div>
+
+    <div class="field">
+      <label for="newPassword">New password</label>
+      <input id="newPassword" type="password" [(ngModel)]="newPassword"
+             autocomplete="new-password" />
+    </div>
+
+    <div class="field">
+      <label for="confirmPassword">Confirm new password</label>
+      <input id="confirmPassword" type="password" [(ngModel)]="confirmPassword"
+             (keyup.enter)="changePassword()" autocomplete="new-password" />
+    </div>
+
+    <button class="btn primary" (click)="changePassword()" [disabled]="isSavingPassword">
+      {{ isSavingPassword ? 'Saving...' : 'Update password' }}
+    </button>
+
+  </section>
+
+</div>

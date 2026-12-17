@@ -1,0 +1,1128 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\plantdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\plantdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\product_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\product_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\product_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\product_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\plant_types_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\plant_types_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\common\\oracleparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\common\\oracleparameters.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\plant_types_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\plant_types_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\plant_details_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\plant_details_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iplant_details_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iplant_details_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\plant_details_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\plant_details_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iplant_details_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iplant_details_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\product_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\product_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\finalproject.infra.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\finalproject.infra.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\finalproject.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\finalproject.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\plant_details_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\plant_details_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\finalproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\finalproject.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\finalproject.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\finalproject.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\adminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\common\\idbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\common\\idbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\common\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\common\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\common\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\common\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\orderitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\orderitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\dto\\dashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\dto\\dashboarddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\dto\\cartitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\dto\\cartitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\dto\\cartitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\dto\\cartitemrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\dto\\cartoperationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\dto\\cartoperationresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iorderitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iorderitemrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\orderitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\orderitemcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\plant_types_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\plant_types_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\plant_care_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\plant_care_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\orderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\orderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\plant_care_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\plant_care_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iorderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iorderitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iadminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iadminrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\dto\\adminloginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\dto\\adminloginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iplant_care_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iplant_care_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iplant_care_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iplant_care_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iplant_types_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iplant_types_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\plant_care_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\plant_care_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iplant_types_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iplant_types_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\dell\\downloads\\finalproject\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\plantcareinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\plantcareinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:12:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T15:31:20.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\Login.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\Login.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\Login.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\Login.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:37:47.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\LoginService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\LoginService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\LoginService.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\LoginService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvzIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:46:51.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\LoginRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\LoginRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\LoginRepository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\LoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:42:24.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\CartController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAwHsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:34:16.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\ICartRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\ICartRepository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:30:15.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\CartRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\CartRepository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\CartRepository.cs",
+              "ViewState": "AgIAAOgAAAAAAAAAAAAiwBABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:29:05.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PlantDetail.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\PlantDetail.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\PlantDetail.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\PlantDetail.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\PlantDetail.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAswDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T18:15:08.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Product_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\Product_Repository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Product_Repository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\Product_Repository.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAswIEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T13:09:19.073Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Product_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Product_Controller.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\Product_Controller.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Product_Controller.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\Product_Controller.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:11:06.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Plant_Types_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Types_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\Plant_Types_Repository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Types_Repository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\Plant_Types_Repository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAiwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T18:29:48.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OracleParameters.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Common\\OracleParameters.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Common\\OracleParameters.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Common\\OracleParameters.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Common\\OracleParameters.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAkwEUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:39:36.155Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Plant_Types_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Types_Controller.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\Plant_Types_Controller.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Types_Controller.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\Plant_Types_Controller.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T20:21:32.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IPlant_Details_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Details_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IPlant_Details_Repository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Details_Repository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IPlant_Details_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T20:00:32.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Plant_Details_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Details_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\Plant_Details_Repository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Details_Repository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\Plant_Details_Repository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAADwv04AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-17T19:59:23.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Plant_Details_Service.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Details_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\Plant_Details_Service.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Details_Service.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\Plant_Details_Service.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T17:15:19.314Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IPlant_Details_Service.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Details_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IPlant_Details_Service.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Details_Service.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IPlant_Details_Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T17:21:27.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Product_Service.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Product_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\Product_Service.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Product_Service.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\Product_Service.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAwE0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T13:03:24.025Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\Product.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\Product.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAxwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T10:16:10.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FinalProject.Infra.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\FinalProject.Infra.csproj",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\FinalProject.Infra.csproj",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\FinalProject.Infra.csproj",
+              "RelativeToolTip": "FinalProject.Infra\\FinalProject.Infra.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-19T15:56:14.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FinalProject.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\FinalProject.Core.csproj",
+              "RelativeDocumentMoniker": "FinalProject.Core\\FinalProject.Core.csproj",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\FinalProject.Core.csproj",
+              "RelativeToolTip": "FinalProject.Core\\FinalProject.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-19T15:56:39.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Plant_Details_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Details_Controller.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\Plant_Details_Controller.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Details_Controller.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\Plant_Details_Controller.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T18:58:26.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FinalProject.API",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\FinalProject.API.csproj",
+              "RelativeDocumentMoniker": "FinalProject\\FinalProject.API.csproj",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\FinalProject.API.csproj",
+              "RelativeToolTip": "FinalProject\\FinalProject.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T11:18:01.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeToolTip": "FinalProject\\Program.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAKUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T15:53:28.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FinalProject.API.csproj",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\FinalProject.API.csproj",
+              "RelativeDocumentMoniker": "FinalProject\\FinalProject.API.csproj",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\FinalProject.API.csproj",
+              "RelativeToolTip": "FinalProject\\FinalProject.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-30T11:18:13.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\AdminService.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\AdminService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:30:32.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\AdminRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\AdminRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\AdminRepository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\AdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:27:25.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Class1.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Class1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Class1.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:28:07.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Common\\JwtService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Common\\JwtService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Common\\JwtService.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Common\\JwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:58:53.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "OrderItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\OrderItemRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\OrderItemRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\OrderItemRepository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\OrderItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:14:46.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ILoginRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\ILoginRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\ILoginRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\ILoginRepository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\ILoginRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:42:50.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Common\\IDbContext.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Common\\IDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Common\\IDbContext.cs",
+              "RelativeToolTip": "FinalProject.Core\\Common\\IDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:54:30.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\Role.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:36:20.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:13:31.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Common\\IJwtService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Common\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Common\\IJwtService.cs",
+              "RelativeToolTip": "FinalProject.Core\\Common\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:56:11.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FinalProject.Core\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T12:28:26.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\ILoginService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\ILoginService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\ILoginService.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\ILoginService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-24T14:47:38.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\CartService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\CartService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\CartService.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:32:55.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\Cart.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:28:11.862Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\ICartService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\ICartService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\ICartService.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:32:24.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DashboardDTO.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\DashboardDTO.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\DTO\\DashboardDTO.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\DashboardDTO.cs",
+              "RelativeToolTip": "FinalProject.Core\\DTO\\DashboardDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:48:32.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CartItemResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\CartItemResponse.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\DTO\\CartItemResponse.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\CartItemResponse.cs",
+              "RelativeToolTip": "FinalProject.Core\\DTO\\CartItemResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:40:07.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\CartItem.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:36:33.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CartItemRequest.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\CartItemRequest.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\DTO\\CartItemRequest.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\CartItemRequest.cs",
+              "RelativeToolTip": "FinalProject.Core\\DTO\\CartItemRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:33:40.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CartOperationResult.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\CartOperationResult.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\DTO\\CartOperationResult.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\CartOperationResult.cs",
+              "RelativeToolTip": "FinalProject.Core\\DTO\\CartOperationResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:31:37.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "OrderItemController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\OrderItemController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\OrderItemController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\OrderItemController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\OrderItemController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:23:29.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "IOrderItemRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IOrderItemRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IOrderItemRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IOrderItemRepository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IOrderItemRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:16:17.152Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Plant_Types_Service.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Types_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\Plant_Types_Service.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Types_Service.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\Plant_Types_Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T18:41:35.733Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Plant_Care_Service.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Care_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\Plant_Care_Service.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Care_Service.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\Plant_Care_Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T15:58:07.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\OrderService.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:10:39.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrderItemService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\OrderItemService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\OrderItemService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\OrderItemService.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\OrderItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:17:16.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Plant_Care_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Care_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\Plant_Care_Repository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Care_Repository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\Plant_Care_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:29:03.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\OrderRepository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\OrderRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:08:07.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IOrderItemService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IOrderItemService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IOrderItemService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IOrderItemService.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IOrderItemService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBoAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:18:53.96Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IOrderService.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:12:02.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IOrderRepository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IOrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:09:05.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T16:02:03.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "IAdminService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IAdminService.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IAdminService.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IAdminService.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IAdminService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAYwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:38:18.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IAdminRepository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IAdminRepository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IAdminRepository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IAdminRepository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IAdminRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:29:38.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AdminLoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\AdminLoginResponse.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\DTO\\AdminLoginResponse.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\DTO\\AdminLoginResponse.cs",
+              "RelativeToolTip": "FinalProject.Core\\DTO\\AdminLoginResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:47:59.278Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IPlant_Care_Service.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Care_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IPlant_Care_Service.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Care_Service.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IPlant_Care_Service.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T15:59:02.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IPlant_Care_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Care_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IPlant_Care_Repository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Care_Repository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IPlant_Care_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T13:29:59.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IPlant_Types_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Types_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IPlant_Types_Repository.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Types_Repository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IPlant_Types_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T18:30:02.521Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "Plant_Care_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Care_Controller.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\Plant_Care_Controller.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Care_Controller.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\Plant_Care_Controller.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-19T15:52:55.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IPlant_Types_Service.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Types_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IPlant_Types_Service.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Types_Service.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IPlant_Types_Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T18:38:24.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "PlantCareInfo.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\PlantCareInfo.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\PlantCareInfo.cs",
+              "ToolTip": "C:\\Users\\DELL\\Downloads\\FinalProject\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\PlantCareInfo.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\PlantCareInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T18:07:45.364Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+
+<nav class="navbar">
+
+  <div class="logo">
+    <img src="images/logo.jpg" alt="Green Store Logo">
+    <span>Green Garden</span>
+  </div>
+
+  <div class="nav-links">
+    <a routerLink="/home">Home</a>
+    <a routerLink="/products">Products</a>
+  </div>
+
+  <div class="nav-actions">
+
+    <a routerLink="/cart" class="cart">🛒 Cart</a>
+
+    <ng-container *ngIf="!isLoggedIn">
+      <button class="login-btn" routerLink="/login">Login </button>
+    </ng-container>
+
+    <ng-container *ngIf="isLoggedIn">
+      <a routerLink="/my-orders">My Orders</a>
+      <a routerLink="/profile">My Profile</a>
+      <button class="login-btn">Logout</button>
+    </ng-container>
+
+  </div>
+
+</nav>

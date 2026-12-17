@@ -1,0 +1,57 @@
+<div class="admin-layout">
+
+  <aside class="sidebar">
+
+    <div class="logo">
+      <span>🌿</span>
+      <h2>Plantify</h2>
+    </div>
+
+    <p class="menu-title">MENU</p>
+
+    <a routerLink="/dashboard"
+       routerLinkActive="active"
+       [routerLinkActiveOptions]="{ exact: true }"
+       class="menu-item">
+      <span>▦</span>
+      Dashboard
+    </a>
+
+    <a routerLink="/admin"
+       routerLinkActive="active"
+       class="menu-item">
+      <span>🌱</span>
+      Manage Products
+    </a>
+
+    <a routerLink="/admin-orders"
+       routerLinkActive="active"
+       class="menu-item">
+      <span>📦</span>
+      Admin Orders
+    </a>
+
+    <a routerLink="/admin-profile"
+       routerLinkActive="active"
+       class="menu-item">
+      <span>👤</span>
+      Admin Profile
+    </a>
+
+    <div class="sidebar-bottom">
+      <div class="admin-info">
+        <div class="admin-avatar">A</div>
+        <div>
+          <h4>Admin</h4>
+          <p>Administrator</p>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+
+  <main class="admin-content">
+    <router-outlet></router-outlet>
+  </main>
+
+</div>

@@ -1,0 +1,35 @@
+<div class="login-container">
+  <div class="login-card">
+
+    <h2>Welcome Back 🌿</h2>
+    <p class="subtitle">Login to your account</p>
+
+    <form (ngSubmit)="Login()">
+
+      <div class="input-group">
+        <label>Username</label>
+        <input
+          type="text"
+          [formControl]="username"
+          placeholder="Enter your username"
+        />
+      </div>
+
+      <div class="input-group">
+        <label>Password</label>
+        <input
+          type="password"
+          [formControl]="password"
+          placeholder="Enter your password"
+        />
+      </div>
+
+      <button type="button" (click)="Login()">
+  Login
+</button>
+
+
+    </form>
+
+  </div>
+</div>

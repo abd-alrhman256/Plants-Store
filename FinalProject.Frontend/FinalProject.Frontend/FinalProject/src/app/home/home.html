@@ -1,0 +1,75 @@
+
+<div class="home-container">
+
+  <header class="store-header">
+    <h1>Green Garden</h1>
+    <p>Bring nature into your home</p>
+  </header>
+
+  <h2>Our Plants</h2>
+
+  <div *ngIf="isLoading">
+    Loading plants...
+  </div>
+
+  <div *ngIf="errorMessage">
+    {{ errorMessage }}
+  </div>
+
+  <!-- Cart success message -->
+  <div *ngIf="cartMessage" class="cart-success">
+    {{ cartMessage }}
+  </div>
+
+  <!-- Cart error message -->
+  <div *ngIf="cartErrorMessage" class="cart-error">
+    {{ cartErrorMessage }}
+  </div>
+
+  <div class="products-container">
+
+    <div class="product-card" *ngFor="let product of products">
+
+      <img
+        [src]="'https://localhost:7128/' + product.imageUrl"
+        [alt]="product.name"
+      />
+
+      <div class="product-info">
+
+        <h3>{{ product.name }}</h3>
+
+        <p>{{ product.description }}</p>
+
+        <h4>{{ product.price }} JD</h4>
+
+        <button
+          type="button"
+          [routerLink]="['/plant-details', product.productId]">
+          View Details
+        </button>
+
+        <button
+          type="button"
+          (click)="addToCart(product)"
+          [disabled]="addingProductId === product.productId">
+
+          {{ addingProductId === product.productId
+              ? 'Adding...'
+              : 'Add to Cart' }}
+
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div *ngIf="!isLoading && products.length === 0">
+    No plants available.
+  </div>
+
+</div>
+
+<button routerLink="/login">Login</button>

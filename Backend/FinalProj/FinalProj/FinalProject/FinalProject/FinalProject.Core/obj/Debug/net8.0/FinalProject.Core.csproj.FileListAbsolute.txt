@@ -1,0 +1,48 @@
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.deps.json
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.AssemblyInfoInputs.cache
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.AssemblyInfo.cs
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\refint\FinalProject.Core.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\ref\FinalProject.Core.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.csproj.AssemblyReference.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.deps.json
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.dll
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.pdb
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.csproj.AssemblyReference.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.AssemblyInfoInputs.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.AssemblyInfo.cs
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.csproj.CoreCompileInputs.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.dll
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\refint\FinalProject.Core.dll
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.pdb
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\ref\FinalProject.Core.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.deps.json
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.csproj.AssemblyReference.cache
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.AssemblyInfoInputs.cache
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.AssemblyInfo.cs
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\refint\FinalProject.Core.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\ref\FinalProject.Core.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.deps.json
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\bin\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.csproj.AssemblyReference.cache
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.AssemblyInfoInputs.cache
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.AssemblyInfo.cs
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\refint\FinalProject.Core.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Core\obj\Debug\net8.0\ref\FinalProject.Core.dll

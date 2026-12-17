@@ -1,0 +1,80 @@
+
+<div class="cart-container">
+
+  <h1>My Shopping Cart</h1>
+  
+  <p class="subtitle">Review your selected plants before checkout.</p>
+
+  <div *ngIf="loading" class="message">
+    Loading your cart...
+  </div>
+
+  <div *ngIf="errorMessage" class="error">
+    {{ errorMessage }}
+  </div>
+
+  <div *ngIf="!loading && !errorMessage">
+
+    <div *ngIf="cartItems.length === 0" class="empty-cart">
+      <h2>Your cart is empty 🌱</h2>
+      <p>Looks like you haven't added any plants yet.</p>
+    </div>
+
+    <div *ngIf="cartItems.length > 0">
+
+      <div class="cart-item" *ngFor="let item of cartItems">
+
+        <img
+          [src]="'https://localhost:7128/' + item.imageUrl"
+          [alt]="item.productName"
+          class="product-image"
+        />
+
+        <div class="product-info">
+          <h3>{{ item.productName }}</h3>
+          <p>{{ item.description }}</p>
+          <p class="price">Price: {{ item.price }} JD</p>
+
+          <div class="quantity">
+            <button
+              (click)="updateQuantity(item, item.quantity - 1)"
+              [disabled]="item.quantity <= 1">
+              -
+            </button>
+
+            <span>{{ item.quantity }}</span>
+
+            <button
+              (click)="updateQuantity(item, item.quantity + 1)">
+              +
+            </button>
+          </div>
+        </div>
+
+        <div class="item-total">
+          <h3>{{ item.totalPrice }} JD</h3>
+
+          <button
+            class="remove-button"
+            (click)="removeItem(item.productId)">
+            Remove
+          </button>
+        </div>
+
+      </div>
+
+      <div class="cart-summary">
+        <h2>Order Summary</h2>
+
+        <button
+  class="checkout-button"
+  routerLink="/checkout">
+  Proceed to Checkout
+</button>
+        
+      </div>
+
+    </div>
+  </div>
+
+</div>

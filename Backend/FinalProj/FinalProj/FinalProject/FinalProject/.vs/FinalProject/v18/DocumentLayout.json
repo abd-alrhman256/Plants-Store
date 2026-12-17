@@ -1,0 +1,361 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\plant_care_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\plant_care_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\plant_details_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\plant_details_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\repository\\plant_types_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\repository\\plant_types_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iplant_care_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iplant_care_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\plant_types_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\plant_types_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\plant_details_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\plant_details_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iplant_types_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iplant_types_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iplant_details_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iplant_details_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\plant_details_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\plant_details_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\repository\\iplant_details_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\repository\\iplant_details_repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\controllers\\plant_care_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\controllers\\plant_care_controller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\plantdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\plantdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iplant_types_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iplant_types_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C2584F0-758A-4D56-BA0D-A477FFCCE7BA}|FinalProject\\FinalProject.API.csproj|solutionrelative:finalproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\plant_types_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\plant_types_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\models\\plantcareinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\models\\plantcareinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\services\\plant_care_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\services\\plant_care_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\services\\iplant_care_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\services\\iplant_care_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\finalproject.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\finalproject.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.infra\\finalproject.infra.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E59FBA47-E558-4185-B67E-CF237C0C5231}|FinalProject.Infra\\FinalProject.Infra.csproj|solutionrelative:finalproject.infra\\finalproject.infra.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|c:\\users\\abooda\\downloads\\finalproj\\finalproj\\finalproject\\finalproject\\finalproject.core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{875D6870-8E8B-4577-962C-E0407ED68B9E}|FinalProject.Core\\FinalProject.Core.csproj|solutionrelative:finalproject.core\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Plant_Care_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Care_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\Plant_Care_Repository.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Care_Repository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\Plant_Care_Repository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.696Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Plant_Details_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Details_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\Plant_Details_Repository.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Details_Repository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\Plant_Details_Repository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAcwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Plant_Types_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Types_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Repository\\Plant_Types_Repository.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Repository\\Plant_Types_Repository.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Repository\\Plant_Types_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IPlant_Care_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Care_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IPlant_Care_Repository.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Care_Repository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IPlant_Care_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Plant_Types_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Types_Controller.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\Plant_Types_Controller.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Types_Controller.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\Plant_Types_Controller.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Plant_Details_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Details_Controller.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\Plant_Details_Controller.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Details_Controller.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\Plant_Details_Controller.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IPlant_Types_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Types_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IPlant_Types_Repository.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Types_Repository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IPlant_Types_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IPlant_Details_Service.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Details_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IPlant_Details_Service.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Details_Service.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IPlant_Details_Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Plant_Details_Service.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Details_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\Plant_Details_Service.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Details_Service.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\Plant_Details_Service.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAkwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IPlant_Details_Repository.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Details_Repository.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Repository\\IPlant_Details_Repository.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Repository\\IPlant_Details_Repository.cs",
+              "RelativeToolTip": "FinalProject.Core\\Repository\\IPlant_Details_Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Plant_Care_Controller.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Care_Controller.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Controllers\\Plant_Care_Controller.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Controllers\\Plant_Care_Controller.cs",
+              "RelativeToolTip": "FinalProject\\Controllers\\Plant_Care_Controller.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAIwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PlantDetail.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\PlantDetail.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\PlantDetail.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\PlantDetail.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\PlantDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPlant_Types_Service.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Types_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IPlant_Types_Service.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Types_Service.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IPlant_Types_Service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeDocumentMoniker": "FinalProject\\Program.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject\\Program.cs",
+              "RelativeToolTip": "FinalProject\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Plant_Types_Service.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Types_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\Plant_Types_Service.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Types_Service.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\Plant_Types_Service.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PlantCareInfo.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\PlantCareInfo.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Models\\PlantCareInfo.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Models\\PlantCareInfo.cs",
+              "RelativeToolTip": "FinalProject.Core\\Models\\PlantCareInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Plant_Care_Service.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Care_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\Services\\Plant_Care_Service.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\Services\\Plant_Care_Service.cs",
+              "RelativeToolTip": "FinalProject.Infra\\Services\\Plant_Care_Service.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IPlant_Care_Service.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Care_Service.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Services\\IPlant_Care_Service.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Services\\IPlant_Care_Service.cs",
+              "RelativeToolTip": "FinalProject.Core\\Services\\IPlant_Care_Service.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FinalProject.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\FinalProject.Core.csproj",
+              "RelativeDocumentMoniker": "FinalProject.Core\\FinalProject.Core.csproj",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\FinalProject.Core.csproj",
+              "RelativeToolTip": "FinalProject.Core\\FinalProject.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-22T15:24:56.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FinalProject.Infra.csproj",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\FinalProject.Infra.csproj",
+              "RelativeDocumentMoniker": "FinalProject.Infra\\FinalProject.Infra.csproj",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Infra\\FinalProject.Infra.csproj",
+              "RelativeToolTip": "FinalProject.Infra\\FinalProject.Infra.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-22T15:24:56.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "FinalProject.Core\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\abooda\\Downloads\\FinalProj\\FinalProj\\FinalProject\\FinalProject\\FinalProject.Core\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "FinalProject.Core\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-22T15:24:56.746Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

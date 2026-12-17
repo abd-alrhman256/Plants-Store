@@ -1,0 +1,5 @@
+wwwroot\IMAGES\15ef0997-27ca-4893-a54c-6b481ee340e3.jpg
+wwwroot\IMAGES\795741a7-d717-4e62-966a-77ab19c4489d.webp
+wwwroot\IMAGES\CERAMIC_POT.avif
+wwwroot\IMAGES\MONSTERA.jpg
+wwwroot\IMAGES\ROSE.jpg

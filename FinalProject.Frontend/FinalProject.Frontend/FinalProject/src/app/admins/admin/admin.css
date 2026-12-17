@@ -1,0 +1,315 @@
+
+/* GENERAL PAGE */
+.admin-container {
+  min-height: 100vh;
+  padding: 35px 6%;
+  background: #f4f8f3;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+/* HEADER */
+.admin-header {
+  text-align: center;
+  margin-bottom: 35px;
+  padding: 25px;
+}
+
+.admin-header h1 {
+  font-size: 36px;
+  color: #245c38;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.admin-header p {
+  color: #718276;
+  font-size: 16px;
+}
+
+/* FORM AND PRODUCTS SECTIONS */
+.form-container,
+.products-section {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 18px rgba(34, 83, 49, 0.08);
+  border: 1px solid #e7eee5;
+}
+
+.form-container h2,
+.products-section h2 {
+  color: #245c38;
+  font-size: 23px;
+  margin-bottom: 25px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #e7eee5;
+}
+
+/* FORM GROUPS */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #344b39;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #d5dfd4;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  background: #fcfdfb;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #438653;
+  box-shadow: 0 0 0 3px rgba(67, 134, 83, 0.12);
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #a2ada3;
+}
+
+.form-group small {
+  color: #d32f2f;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+/* CHECKBOXES */
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 25px 0;
+  padding: 18px;
+  background: #f5f9f3;
+  border-radius: 8px;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #344b39;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.checkbox-group input {
+  width: 17px;
+  height: 17px;
+  accent-color: #347b47;
+  cursor: pointer;
+}
+
+/* FORM BUTTONS */
+.form-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.form-buttons button[type="submit"] {
+  background: #2e7042;
+  color: white;
+}
+
+.form-buttons button[type="submit"]:hover {
+  background: #205731;
+}
+
+.form-buttons button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.cancel-button {
+  background: #e8ece8;
+  color: #455348;
+}
+
+.cancel-button:hover {
+  background: #d5ddd5;
+}
+
+/* PRODUCTS TABLE */
+.products-section {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+thead {
+  background: #eaf2e8;
+}
+
+th {
+  color: #285c3b;
+  font-weight: 700;
+  text-align: left;
+  padding: 15px 12px;
+}
+
+td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #edf1eb;
+  color: #465348;
+  font-size: 14px;
+}
+
+tbody tr {
+  transition: 0.2s;
+}
+
+tbody tr:hover {
+  background: #f6faf5;
+}
+
+/* EDIT AND DELETE BUTTONS */
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-button {
+  background: #397ca5;
+  color: white;
+  padding: 8px 14px;
+}
+
+.edit-button:hover {
+  background: #286487;
+}
+
+.delete-button {
+  background: #c94c4c;
+  color: white;
+  padding: 8px 14px;
+}
+
+.delete-button:hover {
+  background: #a93232;
+}
+
+/* SUCCESS AND ERROR MESSAGES */
+.success-message {
+  background: #e5f5e7;
+  color: #246b35;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #398b4c;
+}
+
+.error-message {
+  background: #fdeaea;
+  color: #b3261e;
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border-left: 4px solid #d04444;
+}
+
+/* LOADING AND EMPTY MESSAGE */
+.products-section p {
+  color: #78877a;
+  padding: 10px 0;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+
+  .admin-container {
+    padding: 20px 4%;
+  }
+
+  .admin-header h1 {
+    font-size: 29px;
+  }
+
+  .form-container,
+  .products-section {
+    padding: 20px;
+  }
+
+  .checkbox-group {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .form-buttons {
+    flex-wrap: wrap;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .image-preview {
+  margin-top: 15px;
+}
+
+.image-preview img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+}
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Layout wrapper: puts the sidebar next to the page content */
+
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f6f8f6;
+  font-family: Arial, sans-serif;
+  color: #26352b;
+}
+
+

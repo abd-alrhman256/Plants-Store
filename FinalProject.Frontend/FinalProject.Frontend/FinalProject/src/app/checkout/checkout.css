@@ -1,0 +1,196 @@
+
+.checkout-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 20px;
+  color: #294332;
+}
+
+.checkout-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.checkout-header h1 {
+  font-size: 35px;
+  color: #285c3b;
+  margin-bottom: 10px;
+}
+
+.checkout-header p {
+  color: #777;
+}
+
+.receipt {
+  background: white;
+  border-radius: 15px;
+  padding: 35px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.receipt-title {
+  text-align: center;
+  border-bottom: 1px dashed #ccc;
+  padding-bottom: 25px;
+}
+
+.receipt-title h2 {
+  color: #285c3b;
+  font-size: 27px;
+}
+
+.receipt-title p {
+  color: #888;
+}
+
+.receipt-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 25px 0;
+  font-weight: bold;
+}
+
+.product-list {
+  border-top: 1px solid #eee;
+}
+
+.receipt-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.product-image {
+  width: 85px;
+  height: 85px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.product-details {
+  flex: 1;
+}
+
+.product-details h3 {
+  margin: 0 0 8px;
+  color: #285c3b;
+}
+
+.product-details p {
+  margin: 4px 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.product-total {
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.receipt-total {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px dashed #ccc;
+}
+
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 12px 0;
+}
+
+.grand-total {
+  font-size: 23px;
+  font-weight: bold;
+  color: #285c3b;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.receipt-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.confirm-button,
+.back-button {
+  padding: 13px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+}
+
+.confirm-button {
+  background: #285c3b;
+  color: white;
+}
+
+.confirm-button:hover {
+  background: #1d452c;
+}
+
+.confirm-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.back-button {
+  background: #eee;
+  color: #333;
+}
+
+.confirmation {
+  margin-top: 25px;
+  padding: 20px;
+  text-align: center;
+  background: #eaf6ec;
+  border-radius: 10px;
+  color: #285c3b;
+}
+
+.confirmation .note {
+  font-size: 13px;
+  color: #777;
+}
+
+.empty-cart,
+.message,
+.error {
+  text-align: center;
+  padding: 30px;
+}
+
+.error {
+  color: #c0392b;
+}
+
+@media (max-width: 600px) {
+  .receipt {
+    padding: 18px;
+  }
+
+  .receipt-item {
+    gap: 10px;
+  }
+
+  .product-image {
+    width: 65px;
+    height: 65px;
+  }
+
+  .product-total {
+    font-size: 13px;
+  }
+
+  .receipt-actions {
+    flex-direction: column;
+  }
+}

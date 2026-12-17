@@ -1,0 +1,287 @@
+
+.orders-page {
+  padding: 30px;
+  background: #f7f9f5;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #26382c;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.page-header h1 {
+  color: #234b35;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #89938a;
+  margin: 0;
+}
+
+.header-icon {
+  background: #e2efdf;
+  padding: 18px;
+  border-radius: 15px;
+  font-size: 28px;
+}
+
+/* Search */
+
+.search-section {
+  margin-bottom: 25px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 12px 15px;
+  border-radius: 12px;
+  border: 1px solid #e4e9e3;
+  max-width: 650px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  flex: 1;
+  min-width: 100px;
+  font-size: 14px;
+}
+
+.search-box button {
+  background: #347348;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #234b35;
+}
+
+.search-box .reset-btn {
+  background: #e8eee8;
+  color: #347348;
+}
+
+/* Tables */
+
+.table-container,
+.details-container {
+  background: white;
+  border-radius: 14px;
+  padding: 22px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+  margin-bottom: 25px;
+  overflow-x: auto;
+}
+
+.table-header,
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.table-header h2,
+.details-header h2 {
+  font-size: 20px;
+  color: #234b35;
+  margin: 0 0 7px;
+}
+
+.table-header p,
+.details-header p {
+  color: #89938a;
+  font-size: 13px;
+  margin: 0;
+}
+
+.orders-count {
+  background: #e8f2e7;
+  color: #347348;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+thead {
+  background: #f4f7f3;
+}
+
+th {
+  color: #718074;
+  font-size: 13px;
+  text-align: left;
+  padding: 15px 12px;
+  white-space: nowrap;
+}
+
+td {
+  padding: 16px 12px;
+  border-bottom: 1px solid #edf0eb;
+  font-size: 13px;
+}
+
+tbody tr:hover {
+  background: #fafcf9;
+}
+
+.order-number {
+  color: #347348;
+  font-weight: bold;
+}
+
+.amount {
+  color: #234b35;
+  font-weight: bold;
+}
+
+/* Status */
+
+.status {
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.pending {
+  background: #fff3d8;
+  color: #b27b15;
+}
+
+.confirmed {
+  background: #e3efff;
+  color: #3474bd;
+}
+
+.shipped {
+  background: #eee5ff;
+  color: #8055b9;
+}
+
+.delivered {
+  background: #e0f4e5;
+  color: #31834b;
+}
+
+.cancelled {
+  background: #ffe5e5;
+  color: #c34444;
+}
+
+/* Buttons */
+
+.details-btn {
+  background: #e6f1e5;
+  color: #347348;
+  border: none;
+  padding: 9px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.details-btn:hover {
+  background: #347348;
+  color: white;
+}
+
+.close-btn {
+  border: none;
+  background: #ffe8e8;
+  color: #c34444;
+  padding: 9px 12px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.close-btn:hover {
+  background: #c34444;
+  color: white;
+}
+
+/* Select */
+
+select {
+  padding: 9px;
+  border: 1px solid #dce7dc;
+  border-radius: 7px;
+  background: #f9fbf8;
+  color: #347348;
+  cursor: pointer;
+  outline: none;
+  font-size: 12px;
+}
+
+select:focus {
+  border-color: #347348;
+}
+
+/* Loading and Messages */
+
+.loading,
+.empty-message {
+  text-align: center;
+  padding: 30px;
+  color: #89938a;
+}
+
+.error-message {
+  background: #ffe5e5;
+  color: #c34444;
+  padding: 15px;
+  border-radius: 9px;
+  margin-bottom: 20px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .orders-page {
+    padding: 15px;
+  }
+
+  .page-header h1 {
+    font-size: 22px;
+  }
+
+  .search-box {
+    flex-wrap: wrap;
+  }
+
+  .table-container,
+  .details-container {
+    padding: 15px;
+  }
+
+  .table-header,
+  .details-header {
+    gap: 10px;
+  }
+
+}

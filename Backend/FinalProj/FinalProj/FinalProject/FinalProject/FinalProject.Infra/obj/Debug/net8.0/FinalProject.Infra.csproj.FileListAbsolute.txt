@@ -1,0 +1,68 @@
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.deps.json
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.pdb
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Core.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.csproj.AssemblyReference.cache
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.AssemblyInfoInputs.cache
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.AssemblyInfo.cs
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.csproj.CoreCompileInputs.cache
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalPro.C11803B7.Up2Date
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\refint\FinalProject.Infra.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.pdb
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\ref\FinalProject.Infra.dll
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.runtimeconfig.json
+C:\Users\abooda\source\repos\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.genruntimeconfig.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.deps.json
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.runtimeconfig.json
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.dll
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.pdb
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Core.dll
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Core.pdb
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.csproj.AssemblyReference.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.AssemblyInfoInputs.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.AssemblyInfo.cs
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.csproj.CoreCompileInputs.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalPro.C11803B7.Up2Date
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.dll
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\refint\FinalProject.Infra.dll
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.pdb
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.genruntimeconfig.cache
+c:\Users\Mostafa Sanajleh\Downloads\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\ref\FinalProject.Infra.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.deps.json
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.runtimeconfig.json
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.pdb
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Core.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.csproj.AssemblyReference.cache
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.AssemblyInfoInputs.cache
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.AssemblyInfo.cs
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.csproj.CoreCompileInputs.cache
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalPro.C11803B7.Up2Date
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\refint\FinalProject.Infra.dll
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.pdb
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.genruntimeconfig.cache
+C:\Users\abooda\Downloads\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\ref\FinalProject.Infra.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.deps.json
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.runtimeconfig.json
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Infra.pdb
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Core.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\bin\Debug\net8.0\FinalProject.Core.pdb
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.csproj.AssemblyReference.cache
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.AssemblyInfoInputs.cache
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.AssemblyInfo.cs
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalPro.C11803B7.Up2Date
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\refint\FinalProject.Infra.dll
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.pdb
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\FinalProject.Infra.genruntimeconfig.cache
+C:\Users\DELL\Downloads\FinalProject\FinalProj\FinalProj\FinalProject\FinalProject\FinalProject.Infra\obj\Debug\net8.0\ref\FinalProject.Infra.dll

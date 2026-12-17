@@ -1,0 +1,172 @@
+
+<div class="checkout-container">
+
+  <div class="checkout-header">
+    <h1>Order Checkout</h1>
+    <p>Review your order before confirming.</p>
+  </div>
+
+  <div *ngIf="loading" class="message">
+    Loading your order details...
+  </div>
+
+  <div *ngIf="errorMessage" class="error">
+    {{ errorMessage }}
+  </div>
+
+  <div *ngIf="!loading && !errorMessage">
+
+    <div *ngIf="cartItems.length === 0" class="empty-cart">
+      <h2>Your cart is empty 🌱</h2>
+      <p>Add some plants before proceeding to checkout.</p>
+
+      <a routerLink="/cart" class="back-button">
+        Back to Cart
+      </a>
+    </div>
+
+    <div *ngIf="cartItems.length > 0">
+
+      <div class="receipt">
+
+        <div class="receipt-title">
+          <h2>Order Receipt</h2>
+          <p>Thank you for choosing our plant store!</p>
+        </div>
+
+        <div class="receipt-info">
+          <span>Order Summary</span>
+          <span>{{ totalItems }} items</span>
+        </div>
+
+        <!-- Customer Information -->
+        <div class="customer-details" *ngIf="!orderConfirmed">
+
+          <h2>Delivery Information</h2>
+
+          <div class="form-group">
+            <label>Full Name</label>
+            <input
+              type="text"
+              name="customerName"
+              [(ngModel)]="customerName"
+              placeholder="Enter your full name"
+            />
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input
+              type="tel"
+              name="phone"
+              [(ngModel)]="phone"
+              placeholder="Enter your phone number"
+            />
+          </div>
+
+          <div class="form-group">
+            <label>Delivery Address</label>
+            <textarea
+              name="deliveryAddress"
+              [(ngModel)]="deliveryAddress"
+              placeholder="Enter your delivery address">
+            </textarea>
+          </div>
+
+          <div class="form-group">
+            <label>Payment Method</label>
+            <input
+              type="text"
+              value="Cash on Delivery"
+              readonly
+            />
+          </div>
+
+        </div>
+
+        <!-- Products -->
+        <div class="product-list">
+
+          <div class="receipt-item" *ngFor="let item of cartItems">
+
+            <img
+              [src]="'https://localhost:7128/' + item.imageUrl"
+              [alt]="item.productName"
+              class="product-image"
+            />
+
+            <div class="product-details">
+              <h3>{{ item.productName }}</h3>
+              <p>Quantity: {{ item.quantity }}</p>
+              <p>Unit Price: {{ item.price | number:'1.2-2' }} JD</p>
+            </div>
+
+            <div class="product-total">
+              {{ item.totalPrice | number:'1.2-2' }} JD
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Total -->
+        <div class="receipt-total">
+
+          <div class="total-row">
+            <span>Total Products:</span>
+            <span>{{ totalItems }}</span>
+          </div>
+
+          <div class="total-row grand-total">
+            <span>Grand Total:</span>
+            <span>{{ totalPrice | number:'1.2-2' }} JD</span>
+          </div>
+
+        </div>
+
+        <!-- Successful Confirmation -->
+        <div class="confirmation" *ngIf="orderConfirmed">
+
+          <h2>🎉 Order Confirmed!</h2>
+
+          <p>Your order has been saved successfully.</p>
+
+          <p *ngIf="orderId">
+            Order ID: <strong>{{ orderId }}</strong>
+          </p>
+
+          <p class="note">
+            Your order is now available in the Admin Orders page.
+          </p>
+
+        </div>
+
+        <!-- Actions -->
+        <div class="receipt-actions">
+
+          <a
+            routerLink="/cart"
+            class="back-button"
+            *ngIf="!orderConfirmed">
+            Back to Cart
+          </a>
+
+          <button
+            class="confirm-button"
+            (click)="confirmOrder()"
+            [disabled]="isPlacingOrder"
+            *ngIf="!orderConfirmed">
+
+            {{ isPlacingOrder ? 'Placing Order...' : 'Confirm Order' }}
+
+          </button>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

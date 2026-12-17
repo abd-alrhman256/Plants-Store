@@ -1,0 +1,136 @@
+
+<div class="dashboard">
+
+  
+
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Header -->
+    <header class="topbar">
+
+      <div>
+        <h1>Dashboard</h1>
+        <p>Welcome back! Here's your store overview.</p>
+      </div>
+
+      <div class="admin-badge">
+        Admin
+      </div>
+
+    </header>
+
+
+    <!-- Loading -->
+    <div *ngIf="isLoading" class="loading">
+      Loading dashboard data...
+    </div>
+
+
+    <!-- Error -->
+    <div *ngIf="errorMessage" class="error">
+      {{ errorMessage }}
+    </div>
+
+
+    <!-- Statistics Cards -->
+    <ng-container *ngIf="!isLoading && !errorMessage && stats">
+
+      <section class="stats">
+
+        <!-- Total Orders -->
+        <div class="stat-card">
+          <div class="stat-icon green">🛒</div>
+
+          <div>
+            <p>Total Orders</p>
+            <h2>{{ stats?.totalOrders ?? 0 }}</h2>
+          </div>
+        </div>
+
+
+        <!-- Total Sales -->
+        <div class="stat-card">
+          <div class="stat-icon blue">💰</div>
+
+          <div>
+            <p>Total Sales</p>
+            <h2>{{ stats?.totalSales ?? 0 }} JOD</h2>
+          </div>
+        </div>
+
+
+        <!-- Pending Orders -->
+        <div class="stat-card">
+          <div class="stat-icon orange">⏳</div>
+
+          <div>
+            <p>Pending Orders</p>
+            <h2>{{ stats?.pendingOrders ?? 0 }}</h2>
+          </div>
+        </div>
+
+
+        <!-- Confirmed Orders -->
+        <div class="stat-card">
+          <div class="stat-icon purple">✅</div>
+
+          <div>
+            <p>Confirmed Orders</p>
+            <h2>{{ stats?.confirmedOrders ?? 0 }}</h2>
+          </div>
+        </div>
+
+
+        <!-- Shipped Orders -->
+        <div class="stat-card">
+          <div class="stat-icon blue">🚚</div>
+
+          <div>
+            <p>Shipped Orders</p>
+            <h2>{{ stats?.shippedOrders ?? 0 }}</h2>
+          </div>
+        </div>
+
+
+        <!-- Delivered Orders -->
+        <div class="stat-card">
+          <div class="stat-icon green">📦</div>
+
+          <div>
+            <p>Delivered Orders</p>
+            <h2>{{ stats?.deliveredOrders ?? 0 }}</h2>
+          </div>
+        </div>
+
+
+        <!-- Cancelled Orders -->
+        <div class="stat-card">
+          <div class="stat-icon red">❌</div>
+
+          <div>
+            <p>Cancelled Orders</p>
+            <h2>{{ stats?.cancelledOrders ?? 0 }}</h2>
+          </div>
+        </div>
+
+      </section>
+
+    </ng-container>
+
+
+    <!-- Orders Chart - Outside ng-container -->
+    <div class="chart-container">
+
+      <h2>Orders Statistics</h2>
+
+      <div class="chart-box">
+        <canvas #ordersChart></canvas>
+      </div>
+
+    </div>
+
+  </main>
+
+</div>

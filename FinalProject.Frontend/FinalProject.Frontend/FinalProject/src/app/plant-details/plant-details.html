@@ -1,0 +1,49 @@
+<div class="details-container">
+
+  <header>
+    <h1>Green Garden</h1>
+    <p>Discover everything about your plant</p>
+  </header>
+
+  <div *ngIf="isLoading">
+    Loading plant details...
+  </div>
+
+  <div *ngIf="errorMessage">
+    {{ errorMessage }}
+  </div>
+
+  <div *ngIf="plant" class="plant-details">
+
+    <img
+      [src]="'https://localhost:7128/' + plant.imageUrl"
+      [alt]="plant.productName"
+      width="250"
+    />
+
+    <h2>{{ plant.productName }}</h2>
+    <h3>{{ plant.price }} JD</h3>
+
+    <p>{{ plant.productDescription }}</p>
+
+    <hr>
+
+    <h3>Plant Information</h3>
+    <p><strong>Plant Type:</strong> {{ plant.plantTypeName }}</p>
+    <p><strong>Type Description:</strong> {{ plant.plantTypeDescription }}</p>
+    <p><strong>Mature Height:</strong> {{ plant.matureHeightCm }} cm</p>
+    <p><strong>Pet Safe:</strong> {{ plant.petSafe ? 'Yes' : 'No' }}</p>
+
+    <hr>
+
+    <h3>Plant Care Information</h3>
+    <p><strong>Light Requirement:</strong> {{ plant.lightName }}</p>
+    <p><strong>Watering Frequency:</strong> {{ plant.wateringName }}</p>
+    <p><strong>Water Every:</strong> {{ plant.daysInterval }} days</p>
+    <p><strong>Care Instructions:</strong> {{ plant.careInstructions }}</p>
+
+    <button routerLink="/home">Back to Home</button>
+
+  </div>
+
+</div>

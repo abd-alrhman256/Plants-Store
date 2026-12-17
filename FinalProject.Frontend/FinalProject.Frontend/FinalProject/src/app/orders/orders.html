@@ -1,0 +1,192 @@
+
+<div class="orders-page">
+
+  <!-- Page Header -->
+  <div class="page-header">
+    <div>
+      <h1>Orders Management</h1>
+      <p>Manage and track customer orders</p>
+    </div>
+    <div class="header-icon">📦</div>
+  </div>
+
+  <!-- Search -->
+  <div class="search-section">
+    <div class="search-box">
+      <span>🔍</span>
+
+      <input
+        type="text"
+        [(ngModel)]="orderNumber"
+        placeholder="Enter Order Number..."
+        (keyup.enter)="searchOrder()"
+      />
+
+      <button (click)="searchOrder()">Search</button>
+
+      <button
+        class="reset-btn"
+        (click)="resetOrders()">
+        Reset
+      </button>
+    </div>
+  </div>
+
+  <!-- Error -->
+  <div class="error-message" *ngIf="errorMessage">
+    {{ errorMessage }}
+  </div>
+
+  <!-- Orders Table -->
+  <div class="table-container">
+
+    <div class="table-header">
+      <div>
+        <h2>All Orders</h2>
+        <p>Customer orders list</p>
+      </div>
+
+      <span class="orders-count">
+        {{ orders.length }} Orders
+      </span>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Order ID</th>
+          <th>Order Number</th>
+          <th>Customer</th>
+          <th>Phone</th>
+          <th>Address</th>
+          <th>Total</th>
+          <th>Payment</th>
+          <th>Status</th>
+          <th>Details</th>
+          <th>Update Status</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr *ngFor="let order of orders">
+
+          <td>#{{ order.orderId }}</td>
+
+          <td class="order-number">
+            {{ order.orderNumber }}
+          </td>
+
+          <td>{{ order.customerName }}</td>
+
+          <td>{{ order.phone }}</td>
+
+          <td>{{ order.deliveryAddress }}</td>
+
+          <td class="amount">
+            {{ order.totalAmount }} JD
+          </td>
+
+          <td>{{ order.paymentMethod }}</td>
+
+          <td>
+            <span
+              class="status"
+              [ngClass]="order.status?.toLowerCase()">
+              {{ order.status }}
+            </span>
+          </td>
+
+          <td>
+            <button
+              class="details-btn"
+              (click)="getOrderDetails(order.orderId)">
+              View Details
+            </button>
+          </td>
+
+          <td>
+            <select
+              #statusSelect
+              [value]="order.status"
+              (change)="updateOrderStatus(order.orderId, statusSelect.value)">
+
+              <option value="Pending">Pending</option>
+              <option value="Confirmed">Confirmed</option>
+              <option value="Shipped">Shipped</option>
+              <option value="Delivered">Delivered</option>
+              <option value="Cancelled">Cancelled</option>
+
+            </select>
+          </td>
+
+        </tr>
+
+        <tr *ngIf="orders.length === 0 && !errorMessage">
+          <td colspan="10" class="empty-message">
+            No orders found.
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+
+ 
+<!-- Order Items Details -->
+<div class="details-container" *ngIf="selectedOrderId !== null">
+
+  <div class="details-header">
+    <div>
+      <h2>Order Items</h2>
+      <p>
+        Order: {{ selectedOrderNumber }}
+        (ID: {{ selectedOrderId }})
+      </p>
+    </div>
+
+    <button class="close-btn" (click)="closeDetails()">
+      ✕
+    </button>
+  </div>
+
+  <div class="error-message" *ngIf="detailsError">
+    {{ detailsError }}
+  </div>
+
+  <table>
+
+    <thead>
+      <tr>
+        <th>Order Item ID</th>
+        <th>Product ID</th>
+        <th>Quantity</th>
+        <th>Unit Price</th>
+        <th>Line Total</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let item of orderItem">
+
+        <td>{{ item.orderItemId }}</td>
+        <td>{{ item.productId }}</td>
+        <td>{{ item.quantity }}</td>
+        <td>{{ item.unitPrice }} JD</td>
+        <td>{{ item.lineTotal }} JD</td>
+
+      </tr>
+    </tbody>
+
+  </table>
+
+  <div
+    class="empty-message"
+    *ngIf="orderItem.length === 0 && !detailsError">
+    No items found for this order.
+  </div>
+
+</div>
+
+
+ 
